@@ -11,15 +11,15 @@
   "dependencies": {
     "@afilmory/be-utils": "workspace:*",
     "@afilmory/utils": "workspace:*",
-    "@hono/node-server": "^1.13.5",
-    "hono": "^4.10.7",
+    "@hono/node-server": "^2.1.6",
+    "hono": "^4.13.16",
     "zod": "catalog:"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
     "nodemon": "3.1.11",
     "typescript": "catalog:",
-    "vite": "7.2.4",
+    "vite": "7.3.7",
     "vite-node": "5.2.0"
   }
 }
