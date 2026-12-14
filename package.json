@@ -59,7 +59,7 @@
     "tsx": "4.20.6",
     "typescript": "catalog:",
     "unplugin-ast": "0.15.4",
-    "vite": "7.2.4",
+    "vite": "7.3.7",
     "vite-bundle-analyzer": "1.2.3",
     "vite-plugin-babel": "1.3.2",
     "vite-plugin-checker": "0.11.0",
