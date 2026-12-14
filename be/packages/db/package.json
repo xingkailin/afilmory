@@ -19,7 +19,7 @@
     "drizzle-orm": "^0.44.7",
     "nodejs-snowflake": "^2.0.1",
     "pg": "^8.16.3",
-    "zod": "^4.1.13"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "drizzle-kit": "0.31.7"
